@@ -11,4 +11,7 @@ while t1 != 0:
   res = res+rem**count
   count = count - 1
   t1 = t1 //10
-if res
+if res == t2:
+  print("Disarium")
+else:
+  print("Disarium number")
