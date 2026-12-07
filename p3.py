@@ -12,3 +12,10 @@ if res == n:
 else:
     print(n, "is not perfect number")
 
+''' output:
+i. n = 6
+   6 is perfect numbmer
+
+ii. n = 21
+    21 is not perfect number
+'''
