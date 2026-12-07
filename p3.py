@@ -11,3 +11,4 @@ if res == n:
     print(n, "is perfect number")
 else:
     print(n, "is not perfect number")
+
