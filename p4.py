@@ -12,3 +12,8 @@ while n!=0:
         d1[rem] += 1
 for k,v in d1.items():
     print(k, '-->', v)
+
+Output -->
+Enter the number : 123547899874563210
+1
+2
