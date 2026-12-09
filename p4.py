@@ -1,3 +1,14 @@
 '''
 Find the frequency of new or find the occurence of each number from the given number digit
 '''
+n = int(input("Enter the number: "))
+d1 = {}
+
+while n!=0:
+    rem = n%10
+    if rem not in d1:
+        d1[rem] = 1
+    else:
+        d1[rem] += 1
+for k,v in d1.items():
+    print(k, '-->', v)
