@@ -9,3 +9,10 @@ while n!=0:
     temp=temp*10
     n//=2
 print(b1)
+
+# Output
+Enter the decimal number: 123
+1111011
+
+Enter the decimal number: 58
+111010
