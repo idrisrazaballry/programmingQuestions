@@ -15,3 +15,15 @@ while n>=10:
         n//=10
     n = sum
 print("Super digit:", n)
+
+'''
+Output:
+Enter the number :58
+Super digit: 4
+Super digit: 4
+
+Enter the number :25
+Super digit: 7
+Super digit: 7
+
+'''
