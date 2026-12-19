@@ -25,7 +25,10 @@ Enter the number : 123547899874563210
 9 --> 2
 0 --> 1
 
-'''num_str = input("Enter the number: ")
+'''
+# When we enter 0 at first then it counts
+
+num_str = input("Enter the number: ")
 d1 = {}
 
 for ch in num_str:
@@ -40,4 +43,4 @@ for ch in num_str:
       d1[digit] += 1
 
 for k, v in d1.items():
-  print(k, '-->', v)
+  print(k, '-->', v)'''
