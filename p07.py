@@ -5,5 +5,6 @@ b = int(input())
 
 v1 = 'A'*a
 v2 = 'B'*b
+res = f'{v1} {v2}
 
-po
+print(len(res))
