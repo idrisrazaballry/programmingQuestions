@@ -12,5 +12,6 @@ print(len(res))
 # Output
 a: 3
 b: 4
+
 # What happens behind the scenes: v1 becomes 'AAA', v2 becomes 'BBBB', and res combines them into 'AAABBBB'.
-• Output: 7
+Output: 7
