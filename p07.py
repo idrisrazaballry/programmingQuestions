@@ -10,7 +10,7 @@ res = f'{v1} {v2}'
 print(len(res))
 
 # Output
-• Input a: 3
-• Input b: 4
-• What happens behind the scenes: v1 becomes 'AAA', v2 becomes 'BBBB', and res combines them into 'AAABBBB'.
+a: 3
+b: 4
+# What happens behind the scenes: v1 becomes 'AAA', v2 becomes 'BBBB', and res combines them into 'AAABBBB'.
 • Output: 7
