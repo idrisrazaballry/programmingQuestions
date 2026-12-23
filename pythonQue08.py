@@ -6,3 +6,9 @@ print(l[1])
 
 res = l[a%2]
 print(res)
+
+'''
+# Logic in single line
+
+print(['even', 'odd'][int(input())%2])
+'''
