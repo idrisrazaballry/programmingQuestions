@@ -12,3 +12,4 @@ print(res)
 
 print(['even', 'odd'][int(input())%2])
 '''
+# Output
