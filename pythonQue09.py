@@ -7,3 +7,4 @@ while n!=0:
   if rem%2 == 0:
     sum += rem
   n = n//10
+print(sum)
