@@ -13,3 +13,8 @@ print(res)
 print(['even', 'odd'][int(input())%2])
 '''
 # Output
+a = 4
+even
+
+a = 5
+odd
