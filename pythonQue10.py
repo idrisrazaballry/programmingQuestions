@@ -7,3 +7,7 @@ while n!=0:
   if rem in n:
     l = rem
 print(l)
+
+
+#Output
+1. 
