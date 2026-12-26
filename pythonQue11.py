@@ -14,3 +14,6 @@ if flag:
   print("Duck number")
 else:
   print("Not Duck number")
+
+# Output
+1. 
