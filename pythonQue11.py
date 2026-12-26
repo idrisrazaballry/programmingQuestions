@@ -16,4 +16,11 @@ else:
   print("Not Duck number")
 
 # Output
-1. 
+1. n = 3210
+   Duck Number
+
+2. n = 0123
+   Not Duck Number
+
+3. n = 0809
+   Duck Number ()
