@@ -23,4 +23,4 @@ else:
    Not Duck Number
 
 3. n = 0809
-   Duck Number ()
+   Duck Number (Even though it starts with a zero, it has another zero inside the number after the first non-zero digit.)
