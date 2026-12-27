@@ -16,3 +16,11 @@ else:
  print("Not prime number")
         
 # Output
+1. 2
+   Prime number
+
+2. 7
+   Prime number
+
+3. 9
+   Not Prime number
