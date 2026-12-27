@@ -15,3 +15,4 @@ if count == 0:
 else:
  print("Not prime number")
         
+# Output
