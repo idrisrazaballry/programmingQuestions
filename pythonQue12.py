@@ -24,3 +24,6 @@ else:
 
 3. 9
    Not Prime number
+
+4. 0
+   Not Prime number
