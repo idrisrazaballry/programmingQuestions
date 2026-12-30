@@ -7,3 +7,5 @@ def reverse_string(text):
 
 sample = "Interview"
 print("Reversed:", reverse_string(sample))
+
+Output
