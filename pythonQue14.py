@@ -9,3 +9,4 @@ sample = "Interview"
 print("Reversed:", reverse_string(sample))
 
 Output
+Reversed: weivretnI
