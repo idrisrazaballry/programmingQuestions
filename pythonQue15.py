@@ -11,3 +11,5 @@ def second_largest(nums):
 
 numbers = [12, 35, 1, 10, 34, 1]
 print("Second largest number:", second_largest(numbers))
+
+Output:
